@@ -1,29 +1,30 @@
-Welcome to the gitlab wiki!
-Move/Rename:
-create dir and move file
-1) md dirname
-2) git mv filetomove dirname/[filetomovewitholdname or mayhave new name]
-git mv oldfilename newfilename //file rename
-git rm filename //remove
+# Welcome to the gitlab wiki!
 
-Diff:
-git diff --staged (for stagging)
-git diff --cached (for stagging)
-git diff filename
-git diff (only from working)
+### Move/Rename:
+* create dir and move file
+* 1) md dirname
+* 2) git mv filetomove dirname/[filetomovewitholdname or mayhave new name]
+* git mv oldfilename newfilename //file rename
+* git rm filename //remove
 
-Status:
-git status
+### Diff:
+* git diff --staged (for stagging)
+* git diff --cached (for stagging)
+* git diff filename
+* git diff (only from working)
 
-Add:
---adding it in staging index
-git add file.txt
---to add all
-git add .
+### Status:
+* git status
 
-Log:
-git log -n 1
-git log --since=2016-01-12
-git log --until =2016-01-12
-git log --grep="init"
-git log HEAD // this point the tip
+### Add:
+* --adding it in staging index
+* git add file.txt
+* --to add all
+* git add .
+
+### Log:
+* git log -n 1
+* git log --since=2016-01-12
+* git log --until =2016-01-12
+* git log --grep="init"
+* git log HEAD // this point the tip
